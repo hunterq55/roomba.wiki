@@ -1,19 +1,26 @@
+In order to correctly model an orbit, many factors have to be considered. Spacecraft movement is very smooth and silky. Spacecrafts move in 6 degrees of freedom (DoF).  `[translation in x, y, and z; and rotation about each axis] ` Even though this project is designed as a rough prototype, we still needed an robotic arm precise enough to successfully demo the concept of the vehicle, while staying time and cost efficient. 
+
+Because of the restraints of our lab, we were also forced to consider other caveats in the design of our robotic arm.
+
+
 ## REQUIREMENTS
-Because of the restraints of our lab, we were forced to hold the initial prototype to several constraints.
   
    - Accuracy
 
-The movement required to accurately model an orbit must be precise enough so that the movement is both smooth and repeatable. We initially considered this ["Kick-ass Robotic Arm,"](https://lifehacker.com/build-a-kickass-robot-arm-the-perfect-arduino-project-1700643747) however when you start to look at the robotic arm, it utilizes servo motors. Servo motors are a terrible chose for the movement required. [As you can see in this demo,](https://www.youtube.com/watch?v=B2fl8-L6xcA) servo motor movement is **very** imprecise.
+The movement required to accurately model an orbit must be precise enough so that the movement is both smooth and repeatable. We initially considered this ["Kick-ass Robotic Arm,"](https://lifehacker.com/build-a-kickass-robot-arm-the-perfect-arduino-project-1700643747) however looking at the robotic arm, servo motors are used. Servo motors are a terrible chose for the movement required. [As you can see in this demo,](https://www.youtube.com/watch?v=B2fl8-L6xcA) servo motor movement is **very** imprecise. While the initial prototype does not need to be perfect, some precise movement is needed in order to completely demo the concept of the vehicle. 
 
 
-- Cost
+  - Cost
 
-Due to the small size and recent inception of the lab, we did not have much funding at the beginning of this project. The robotic arm must have been under $1000. This price range had its own separate disadvantages. 
+Due to the small size and recent inception of the lab, we did not have much funding at the beginning of this project. The robotic arm must have been under $1000.
 
 
-  - Degrees of Freedom (DoF)
+  - Degrees of Freedom
 
- In order to fully control an object in a three dimensional space, there must be at least 6 DoF. `[translation in x, y, and z; and rotation about each axis] `
+ In a three dimensional space, an object can move with 6 DoF. The robotic arm and ground platform together need to make up at least all 6 DoF. If there are redundant DoFs `(both the ground platform and robotic arm can rotate about the z-axis)' you can design the kinematics to use one, the other, or a combination of both considering what action the vehicle is preforming. When coupled with any ground platform, at least 2 degrees are achieved; these are translations in the xy-plane. Early on, we settled on the [3WD Omni-Directional Nexus Robot](https://www.robotshop.com/en/3wd-compact-omni-directional-arduino-compatible-mobile-robot.html) which allows simultaneous movements in the xy-plane and rotation about the z-axis. Because of our choice of ground platform, we were now given the choice of several arms that have less than 6 DoF. Many robotic arms on the market do not only have the remaining DoFs that make up the total 6; no matter which robotic arm we chose, there we going to be redundant DoF on the body, unless we built a robotic arm specifically designed to couple with the ground platform we chose.
 
-When coupled with any ground platform, at least 2 degrees are achieved which are translations in the xy-plane. Early on, we settled on the [3WD Omni-Directional Nexus Robot](https://www.robotshop.com/en/3wd-compact-omni-directional-arduino-compatible-mobile-robot.html) which allows simultaneous movements in the xy-plane and rotation about the z-axis. Because of our chose of ground platform, we were now given the chose of several robots that have less than 6 DoF.
-     
+
+## BUILD OR BUY?
+
+When considering the restraints that we were forced to hold on the robotic arm, it seems advantageous to design our own robotic arm and build it from scratch. Building a robotic comes with many of its own challenges that further adds to the complexity of the project. 
+
