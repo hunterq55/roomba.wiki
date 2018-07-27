@@ -1,1 +1,1 @@
-Welcome to the roomba-2 wiki!
+[Choosing a Robotic Arm](https://github.com/hunterq55/roomba/wiki/Choosing-a-Robotic-Arm)
