@@ -13,9 +13,7 @@ Due to the small size and recent inception of the lab, we did not have much fund
 
   - Degrees of Freedom (DoF)
 
- In order to fully control an object in a three dimensional space, there must be at least 6 DoF.
- 
- `[translation in x, y, and z; and rotation about each axis] `
+ In order to fully control an object in a three dimensional space, there must be at least 6 DoF. `[translation in x, y, and z; and rotation about each axis] `
 
 When coupled with any ground platform, at least 2 degrees are achieved which are translations in the xy-plane. Early on, we settled on the [3WD Omni-Directional Nexus Robot](https://www.robotshop.com/en/3wd-compact-omni-directional-arduino-compatible-mobile-robot.html) which allows simultaneous movements in the xy-plane and rotation about the z-axis. Because of our chose of ground platform, we were now given the chose of several robots that have less than 6 DoF.
      
