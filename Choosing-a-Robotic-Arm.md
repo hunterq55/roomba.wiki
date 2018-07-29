@@ -15,7 +15,7 @@ The movement required to accurately model an orbit must be precise enough so tha
 
 Due to the small size and recent inception of the lab, we did not have much funding at the beginning of this project. The robotic arm must have been under $1000. One challenge that we encountered was price range. Within this range, commercial arms closer to $1000 were not precise enough for the repeatable movement. By preforming a market survey only taking into account accuracy, our team found only high precision robotic arms available at costs multiple times beyond our budget on the commercial market. 
 
-/
+//
 
 
   - Degrees of Freedom
@@ -23,6 +23,13 @@ Due to the small size and recent inception of the lab, we did not have much fund
  In a three dimensional space, an object can move with 6 DoF. The robotic arm and ground platform together need to make up at least all 6 DoF. If there are redundant DoFs `(both the ground platform and robotic arm can rotate about the z-axis)` you can design the kinematics to use one, the other, or a combination of both considering what action the vehicle is preforming. When coupled with any ground platform, at least 2 degrees are achieved; these are translations in the xy-plane. Early on, we settled on the [3WD Omni-Directional Nexus Robot](https://www.robotshop.com/en/3wd-compact-omni-directional-arduino-compatible-mobile-robot.html) which allows simultaneous movements in the xy-plane and rotation about the z-axis. Because of our choice of ground platform, we were now given the choice of several arms that have less than 6 DoF. Many robotic arms on the market do not only have the remaining DoFs that make up the total 6; no matter which robotic arm we chose, there we going to be redundant DoF on the body, unless we built a robotic arm specifically designed to couple with the ground platform we chose.
 
 /
+
+
+  - Platform
+
+ Many of the robotic arms on the market support various platforms. These platforms include Arduino, ROS, and raspberry pi. The most future-proof and largest supported platform to create the arm with is using the ROS platform. Many simulation programs that solve the inverse kinematics support direct plugin with ROS. 
+
+///
 
 
 ## BUILD OR BUY?
@@ -33,11 +40,6 @@ When considering the restraints that we were forced to hold on the robotic arm, 
 
 ## FINAL CHOICE
 
-
-Based on the requirements described above, we 
-
-/
-
 After considering many different options, our lab decided to follow the guide to building the AR2 robotic arm created by Chris Annin. The project files can be found [here.](https://github.com/Chris-Annin/AR2)
-/
+//
 
