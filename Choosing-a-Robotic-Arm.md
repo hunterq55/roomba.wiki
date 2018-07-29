@@ -31,3 +31,8 @@ When considering the restraints that we were forced to hold on the robotic arm, 
 
 /
 
+## FINAL CHOICE
+
+After considering many different options, our lab decided to follow the guide to building the AR2 robotic arm created by Chris Annin. The project files can be found [here.](https://github.com/Chris-Annin/AR2)
+/
+
