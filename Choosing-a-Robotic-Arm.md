@@ -69,15 +69,19 @@ Let's take a quick look at the these three platforms and the pros and cons.
 
     - Less documentation relating to our project
 
+/
+
 
 ## BUILD OR BUY?
 
 When considering the restraints that we were forced to hold on the robotic arm, it seems advantageous to design our own robotic arm and build it from scratch. Building a robotic comes with many of its own challenges that further adds to the complexity of the project. While creating linkages and solving the inverse kinematics would not be the largest challenge, one caveat of this phase is our limited time. The initial design phase of the robot is described as a rapid prototyping phase. The time allotted to solving these new challenges would have interfered with the prototyping and testing the coupled vehicle.
+
 /
 
 
 ## FINAL CHOICE
 
 After considering many different options, our lab decided to follow the guide to building the AR2 robotic arm created by Chris Annin. The project files can be found [here.](https://github.com/Chris-Annin/AR2)
+
 //
 
