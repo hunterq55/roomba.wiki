@@ -6,30 +6,68 @@ Because of the restraints of our lab, we were also forced to consider other cave
 
 ## REQUIREMENTS
   
-   - Accuracy
+   ### Accuracy
 
 The movement required to accurately model an orbit must be precise enough so that the movement is both smooth and repeatable. We initially considered this ["Kick-ass Robotic Arm,"](https://lifehacker.com/build-a-kickass-robot-arm-the-perfect-arduino-project-1700643747) however looking at the robotic arm, servo motors are used. Servo motors are a terrible chose for the movement required. [As you can see in this demo,](https://www.youtube.com/watch?v=B2fl8-L6xcA) servo motor movement is **very** imprecise. While the initial prototype does not need to be perfect, some precise movement is needed in order to completely demo the concept of the vehicle. Continuing our search led us to consider a stepper motor design. If you would like to learn more about stepper motors adafruit has created [a great article that can be found here.](https://cdn-learn.adafruit.com/downloads/pdf/all-about-stepper-motors.pdf) While speed is not a main concern in this application, a larger step count motor will allow for the precision we desire in the simulation.
 
 
-  - Cost
+  ### Cost
 
-Due to the small size and recent inception of the lab, we did not have much funding at the beginning of this project. The robotic arm must have been under $1000. One challenge that we encountered was price range. Within this range, commercial arms closer to $1000 were not precise enough for the repeatable movement. By preforming a market survey only taking into account accuracy, our team found only high precision robotic arms available at costs multiple times beyond our budget on the commercial market. 
+Due to the small size of the lab, we did not have much funding at the beginning of this project. The robotic arm must have been under $1000. One challenge that we encountered was price range. Within this range, commercial arms closer to $1000 were not precise enough for the repeatable movement. By preforming a market survey only taking into account accuracy, our team found only high precision robotic arms available at costs multiple times beyond our budget on the commercial market. 
 
 //
 
 
-  - Degrees of Freedom
+  ### Degrees of Freedom
 
  In a three dimensional space, an object can move with 6 DoF. The robotic arm and ground platform together need to make up at least all 6 DoF. If there are redundant DoFs `(both the ground platform and robotic arm can rotate about the z-axis)` you can design the kinematics to use one, the other, or a combination of both considering what action the vehicle is preforming. When coupled with any ground platform, at least 2 degrees are achieved; these are translations in the xy-plane. Early on, we settled on the [3WD Omni-Directional Nexus Robot](https://www.robotshop.com/en/3wd-compact-omni-directional-arduino-compatible-mobile-robot.html) which allows simultaneous movements in the xy-plane and rotation about the z-axis. Because of our choice of ground platform, we were now given the choice of several arms that have less than 6 DoF. Many robotic arms on the market do not only have the remaining DoFs that make up the total 6; no matter which robotic arm we chose, there we going to be redundant DoF on the body, unless we built a robotic arm specifically designed to couple with the ground platform we chose.
 
 /
 
 
-  - Platform
+  ### Platform
 
- Many of the robotic arms on the market support various platforms. These platforms include Arduino, ROS, and raspberry pi. The most future-proof and largest supported platform to create the arm with is using the ROS platform. Many simulation programs that solve the inverse kinematics support direct plugin with ROS. 
+ Many of the robotic arms on the market support various platforms; these platforms include Arduino, ROS, and raspberry pi, and each platform comes with its own advantages and disadvantages. 
 
-///
+Let's take a quick look at the these three platforms and the pros and cons.
+
+   #### Arduino
+
+  - Advantages
+
+    - Easiest to learn
+    
+    - Largely supported
+
+  - Disadvantages
+
+    - Less complex than other platforms
+
+   #### ROS
+
+  - Advantages
+
+    - Largely supported
+
+    - Will support more advanced hardware as we begin to expand the project.
+
+    - Many programs that can simulate kinematics support direct plugin with ROS.
+
+  - Disadvantages
+
+    - Harder to learn
+ 
+   #### Raspberry PI
+
+  - Advantages
+
+    - Can interface with current GPS system in the lab
+
+    - More functionality than microprocessors
+
+  - Disadvantages
+
+    - Less documentation relating to our project
 
 
 ## BUILD OR BUY?
