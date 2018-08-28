@@ -1,1 +1,1 @@
-blah
+There are two main branches of design that our team thought about when designing this vehicle. A complete 6 degrees of freedom robotic arm, or a crane-gimbal design.
