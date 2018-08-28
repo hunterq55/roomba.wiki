@@ -4,4 +4,4 @@
 
 [Possible End Effector Designs](https://github.com/hunterq55/roomba/wiki/Possible-End-Effector-Designs)
 
-### Ground VEHICLE DESIGN
+### GROUND VEHICLE DESIGN
